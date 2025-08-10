@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 像素化圖片 */
+img {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
